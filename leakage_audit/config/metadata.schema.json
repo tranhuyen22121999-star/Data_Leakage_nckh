@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://leakage-audit.local/schemas/metadata.schema.json",
+  "title": "Leakage Audit Metadata",
+  "description": "Metadata mô tả bài toán, prediction time và vai trò các đặc trưng.",
+  "type": "object",
+  "required": [
+    "prediction_time",
+    "target",
+    "group_col",
+    "features"
+  ],
+  "properties": {
+    "prediction_time": {
+      "type": "string",
+      "description": "Mốc thời gian mô hình phải đưa ra dự đoán."
+    },
+    "target": {
+      "type": "string",
+      "description": "Tên cột nhãn mục tiêu."
+    },
+    "group_col": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Tên cột định danh nhóm (thực thể), hoặc null nếu không có."
+    },
+    "features": {
+      "type": "object",
+      "description": "Ánh xạ tên cột sang mô tả đặc trưng.",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "available_at_prediction"
+        ],
+        "properties": {
+          "available_at_prediction": {
+            "type": "boolean",
+            "description": "Cột có sẵn tại prediction_time hay không."
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "feature",
+              "target",
+              "id",
+              "group"
+            ]
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

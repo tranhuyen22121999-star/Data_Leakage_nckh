@@ -1,0 +1,19 @@
+name: leakage-audit
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - jinja2
+  - openpyxl
+  - streamlit
+  - plotly
+  - pytest
+  - jupyter
+  - pip
+  - pip:
+      - -e .

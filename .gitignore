@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Mô hình / artifact
+*.pkl
+*.joblib
+
+# Hệ điều hành / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Dữ liệu: không commit dữ liệu thật, chỉ giữ .gitkeep
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Báo cáo sinh ra: không commit, chỉ giữ .gitkeep
+reports/*
+!reports/.gitkeep
+
+# Lưu ý: không chặn results/ (chứa JSON/CSV nhỏ, cần commit)

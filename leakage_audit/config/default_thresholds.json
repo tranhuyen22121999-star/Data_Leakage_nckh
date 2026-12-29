@@ -1,0 +1,22 @@
+{
+  "provisional": true,
+  "note": "Ngưỡng tạm thời cho các phép kiểm tra; ngưỡng thật sẽ chốt tại T-047. Giá trị null nghĩa là chưa xác định.",
+  "preprocessing": {
+    "provisional": true,
+    "correlation_threshold": null
+  },
+  "duplicates": {
+    "provisional": true,
+    "near_duplicate_similarity_threshold": null,
+    "duplicate_rate_threshold": null
+  },
+  "illegitimate": {
+    "provisional": true,
+    "target_correlation_threshold": null,
+    "mutual_information_threshold": null
+  },
+  "group": {
+    "provisional": true,
+    "group_overlap_threshold": null
+  }
+}

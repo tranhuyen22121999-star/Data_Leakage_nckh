@@ -1,0 +1,27 @@
+{
+  "prediction_time": "đầu HK1",
+  "target": "y",
+  "group_col": "student_id",
+  "features": {
+    "student_id": {
+      "available_at_prediction": true,
+      "role": "group",
+      "description": "Mã sinh viên giả lập"
+    },
+    "x1": {
+      "available_at_prediction": true,
+      "role": "feature",
+      "description": "Đặc trưng số giả lập thứ nhất"
+    },
+    "x2": {
+      "available_at_prediction": true,
+      "role": "feature",
+      "description": "Đặc trưng số giả lập thứ hai"
+    },
+    "y": {
+      "available_at_prediction": false,
+      "role": "target",
+      "description": "Nhãn nhị phân giả lập"
+    }
+  }
+}

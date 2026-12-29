@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "leakage-audit"
+version = "0.1.0"
+description = "Hệ thống kiểm toán Data Leakage trong quy trình học máy trên dữ liệu dạng bảng (dự đoán kết quả học tập sinh viên)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = [
+    "pandas",
+    "numpy",
+    "scipy",
+    "scikit-learn",
+    "jinja2",
+    "openpyxl",
+]
+
+[project.optional-dependencies]
+web = ["streamlit", "plotly"]
+pdf = ["reportlab"]
+dev = ["pytest"]
+
+[project.scripts]
+leakage-audit = "leakage_audit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["leakage_audit*"]
+
+[tool.setuptools.package-data]
+leakage_audit = ["config/*.json", "templates/*.j2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
